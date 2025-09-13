@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Programming Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav id="navbar">
+        <header>Python Programming Guide</header>
+        <a class="nav-link" href="#Introduction">Introduction</a>
+        <a class="nav-link" href="#Getting_Started">Getting Started</a>
+        <a class="nav-link" href="#Variables_and_Data_Types">Variables and Data Types</a>
+        <a class="nav-link" href="#Control_Structures">Control Structures</a>
+        <a class="nav-link" href="#Functions_and_Modules">Functions and Modules</a>
+        <a class="nav-link" href="#Object_Oriented_Programming">Object Oriented Programming</a>
+        <a class="nav-link" href="#Error_Handling">Error Handling</a>
+        <a class="nav-link" href="#File_Operations">File Operations</a>
+    </nav>
+
+    <main id="main-doc">
+        <section class="main-section" id="Introduction">
+            <header>Introduction</header>
+            <p>Python is a high-level, interpreted programming language known for its simplicity and readability. Created by Guido van Rossum and first released in 1991, Python has become one of the most popular programming languages in the world.</p>
+            
+            <p>Python's design philosophy emphasizes code readability with its notable use of significant whitespace. Its language constructs and object-oriented approach aim to help programmers write clear, logical code for small and large-scale projects.</p>
+            
+            <p>Python is dynamically typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented, and functional programming. Python is often described as a "batteries included" language due to its comprehensive standard library.</p>
+            
+            <p>Some key features of Python include:</p>
+            <ul>
+                <li>Easy to learn and use</li>
+                <li>Interpreted language</li>
+                <li>Cross-platform compatibility</li>
+                <li>Extensive standard library</li>
+                <li>Large community support</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Getting_Started">
+            <header>Getting Started</header>
+            <p>To begin programming in Python, you first need to install Python on your system. Python can be downloaded from the official website at python.org. The installation process varies depending on your operating system.</p>
+            
+            <p>Once Python is installed, you can start writing Python code using various methods:</p>
+            <ul>
+                <li>Interactive Python shell (REPL)</li>
+                <li>Text editors like VS Code, Sublime Text, or Atom</li>
+                <li>Integrated Development Environments (IDEs) like PyCharm or IDLE</li>
+                <li>Jupyter Notebooks for data science projects</li>
+            </ul>
+            
+            <p>Your first Python program is traditionally a "Hello, World!" program. Here's how you write it:</p>
+            <code>print("Hello, World!")</code>
+            
+            <p>To run this program, save it in a file with a <code>.py</code> extension and execute it using the Python interpreter:</p>
+            <code>python hello_world.py</code>
+            
+            <p>Python uses indentation to define code blocks, which makes the code more readable and enforces good programming practices.</p>
+        </section>
+
+        <section class="main-section" id="Variables_and_Data_Types">
+            <header>Variables and Data Types</header>
+            <p>In Python, variables are used to store data values. Unlike many other programming languages, Python has no command for declaring a variable. A variable is created the moment you first assign a value to it.</p>
+            
+            <p>Python has several built-in data types:</p>
+            <ul>
+                <li><strong>Numbers:</strong> int, float, complex</li>
+                <li><strong>Strings:</strong> str</li>
+                <li><strong>Boolean:</strong> bool</li>
+                <li><strong>Sequences:</strong> list, tuple, range</li>
+                <li><strong>Mappings:</strong> dict</li>
+                <li><strong>Sets:</strong> set, frozenset</li>
+            </ul>
+            
+            <p>Here are examples of variable assignments for different data types:</p>
+            <code>
+# Integer
+age = 25
+
+# Float
+price = 19.99
+
+# String
+name = "Alice"
+
+# Boolean
+is_student = True
+
+# List
+fruits = ["apple", "banana", "orange"]
+
+# Dictionary
+person = {"name": "Bob", "age": 30}
+            </code>
+            
+            <p>Python is dynamically typed, meaning you don't need to declare the type of a variable explicitly. The interpreter automatically determines the type based on the value assigned.</p>
+            
+            <p>You can check the type of a variable using the <code>type()</code> function:</p>
+            <code>print(type(age))  # Output: &lt;class 'int'&gt;</code>
+        </section>
+
+        <section class="main-section" id="Control_Structures">
+            <header>Control Structures</header>
+            <p>Control structures in Python allow you to control the flow of your program's execution. They include conditional statements and loops that help you make decisions and repeat actions.</p>
+            
+            <p>The main conditional statement in Python is the <code>if</code> statement, which can be combined with <code>elif</code> and <code>else</code>:</p>
+            <code>
+if age >= 18:
+    print("You are an adult")
+elif age >= 13:
+    print("You are a teenager")
+else:
+    print("You are a child")
+            </code>
+            
+            <p>Python provides two main types of loops:</p>
+            <ul>
+                <li><strong>for loop:</strong> Used to iterate over sequences</li>
+                <li><strong>while loop:</strong> Repeats as long as a condition is true</li>
+            </ul>
+            
+            <p>Here's an example of a for loop iterating over a list:</p>
+            <code>
+fruits = ["apple", "banana", "orange"]
+for fruit in fruits:
+    print(f"I like {fruit}")
+            </code>
+            
+            <p>And here's a while loop example:</p>
+            <code>
+count = 0
+while count < 5:
+    print(f"Count: {count}")
+    count += 1
+            </code>
+            
+            <p>Python also supports loop control statements like <code>break</code> and <code>continue</code> to modify loop behavior.</p>
+        </section>
+
+        <section class="main-section" id="Functions_and_Modules">
+            <header>Functions and Modules</header>
+            <p>Functions in Python are blocks of reusable code that perform specific tasks. They help organize code, reduce repetition, and make programs more modular and maintainable.</p>
+            
+            <p>You define a function using the <code>def</code> keyword:</p>
+            <code>
+def greet(name):
+    return f"Hello, {name}!"
+
+# Call the function
+message = greet("Alice")
+print(message)  # Output: Hello, Alice!
+            </code>
+            
+            <p>Functions can have parameters with default values:</p>
+            <code>
+def calculate_area(length, width=1):
+    return length * width
+
+# Using default parameter
+area1 = calculate_area(5)      # width defaults to 1
+area2 = calculate_area(5, 3)   # width is 3
+            </code>
+            
+            <p>Modules are files containing Python code that can define functions, classes, and variables. Python's standard library includes many useful modules:</p>
+            <ul>
+                <li><code>math</code> - Mathematical functions</li>
+                <li><code>random</code> - Generate random numbers</li>
+                <li><code>datetime</code> - Date and time handling</li>
+                <li><code>os</code> - Operating system interface</li>
+                <li><code>json</code> - JSON data handling</li>
+            </ul>
+            
+            <p>You can import modules using the <code>import</code> statement:</p>
+            <code>
+import math
+import random
+
+# Use functions from imported modules
+result = math.sqrt(16)
+random_number = random.randint(1, 10)
+            </code>
+        </section>
+
+        <section class="main-section" id="Object_Oriented_Programming">
+            <header>Object Oriented Programming</header>
+            <p>Object-Oriented Programming (OOP) is a programming paradigm that uses objects and classes to structure code. Python supports OOP principles including encapsulation, inheritance, and polymorphism.</p>
+            
+            <p>A class is a blueprint for creating objects. Here's how you define a class in Python:</p>
+            <code>
+class Car:
+    def __init__(self, make, model, year):
+        self.make = make
+        self.model = model
+        self.year = year
+        self.odometer = 0
+    
+    def start_engine(self):
+        print(f"The {self.year} {self.make} {self.model} engine is now running!")
+    
+    def drive(self, miles):
+        self.odometer += miles
+        print(f"Drove {miles} miles. Total: {self.odometer} miles")
+            </code>
+            
+            <p>You can create objects (instances) from a class:</p>
+            <code>
+# Create a car object
+my_car = Car("Toyota", "Camry", 2022)
+
+# Use the object's methods
+my_car.start_engine()
+my_car.drive(100)
+            </code>
+            
+            <p>Python supports inheritance, allowing you to create new classes based on existing ones:</p>
+            <code>
+class ElectricCar(Car):
+    def __init__(self, make, model, year, battery_capacity):
+        super().__init__(make, model, year)
+        self.battery_capacity = battery_capacity
+    
+    def charge_battery(self):
+        print(f"Charging the {self.battery_capacity}kWh battery...")
+            </code>
+        </section>
+
+        <section class="main-section" id="Error_Handling">
+            <header>Error Handling</header>
+            <p>Error handling in Python is accomplished using try-except blocks. This allows your program to gracefully handle errors and continue execution instead of crashing.</p>
+            
+            <p>The basic syntax for error handling is:</p>
+            <code>
+try:
+    # Code that might raise an exception
+    result = 10 / 0
+except ZeroDivisionError:
+    # Handle specific exception
+    print("Cannot divide by zero!")
+except Exception as e:
+    # Handle any other exception
+    print(f"An error occurred: {e}")
+finally:
+    # Code that always runs
+    print("Cleanup code here")
+            </code>
+            
+            <p>Common types of exceptions in Python include:</p>
+            <ul>
+                <li><code>ValueError</code> - Invalid value for operation</li>
+                <li><code>TypeError</code> - Wrong data type</li>
+                <li><code>IndexError</code> - List index out of range</li>
+                <li><code>KeyError</code> - Dictionary key not found</li>
+                <li><code>FileNotFoundError</code> - File doesn't exist</li>
+            </ul>
+            
+            <p>You can also raise your own exceptions using the <code>raise</code> statement:</p>
+            <code>
+def validate_age(age):
+    if age < 0:
+        raise ValueError("Age cannot be negative")
+    if age > 150:
+        raise ValueError("Age seems unrealistic")
+    return True
+            </code>
+        </section>
+
+        <section class="main-section" id="File_Operations">
+            <header>File Operations</header>
+            <p>Python provides built-in functions and methods for working with files. You can read from files, write to files, and perform various file operations.</p>
+            
+            <p>To open a file, use the <code>open()</code> function. It's recommended to use the <code>with</code> statement to ensure proper file handling:</p>
+            <code>
+# Reading a file
+with open("example.txt", "r") as file:
+    content = file.read()
+    print(content)
+
+# Writing to a file
+with open("output.txt", "w") as file:
+    file.write("Hello, World!")
+            </code>
+            
+            <p>File modes determine how the file is opened:</p>
+            <ul>
+                <li><code>"r"</code> - Read mode (default)</li>
+                <li><code>"w"</code> - Write mode (overwrites existing content)</li>
+                <li><code>"a"</code> - Append mode</li>
+                <li><code>"r+"</code> - Read and write mode</li>
+                <li><code>"b"</code> - Binary mode (e.g., "rb", "wb")</li>
+            </ul>
+            
+            <p>You can read files line by line for better memory efficiency:</p>
+            <code>
+with open("large_file.txt", "r") as file:
+    for line in file:
+        print(line.strip())  # strip() removes newline characters
+            </code>
+            
+            <p>For working with CSV files, Python provides the <code>csv</code> module, and for JSON files, there's the <code>json</code> module. These modules make it easy to work with structured data formats.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
